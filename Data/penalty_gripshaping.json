@@ -1,0 +1,36 @@
+{
+  "description": "Grip shaping penalties. Control part work affecting handling and comfort.",
+  "parameter": "ergonomicAccuracy",
+  "thresholds": [
+    {
+      "minAccuracy": 0.95,
+      "attackSpeed": 1.0,
+      "staminaCost": 1.0,
+      "stability": 1.0
+    },
+    {
+      "minAccuracy": 0.85,
+      "attackSpeed": 0.99,
+      "staminaCost": 1.01,
+      "stability": 0.99
+    },
+    {
+      "minAccuracy": 0.70,
+      "attackSpeed": 0.97,
+      "staminaCost": 1.03,
+      "stability": 0.97
+    },
+    {
+      "minAccuracy": 0.50,
+      "attackSpeed": 0.95,
+      "staminaCost": 1.05,
+      "stability": 0.95
+    },
+    {
+      "minAccuracy": 0.0,
+      "attackSpeed": 0.92,
+      "staminaCost": 1.08,
+      "stability": 0.92
+    }
+  ]
+}

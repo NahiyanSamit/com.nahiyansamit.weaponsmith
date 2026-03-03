@@ -1,0 +1,30 @@
+{
+  "description": "Heat penalties based on percentage deviation from material's idealTemp. Formula: abs(actualTemp - idealTemp) / idealTemp * 100",
+  "thresholds": [
+    {
+      "maxPercent": 5,
+      "durability": 1.0,
+      "stability": 1.0
+    },
+    {
+      "maxPercent": 10,
+      "durability": 0.98,
+      "stability": 0.99
+    },
+    {
+      "maxPercent": 20,
+      "durability": 0.93,
+      "stability": 0.95
+    },
+    {
+      "maxPercent": 35,
+      "durability": 0.87,
+      "stability": 0.90
+    },
+    {
+      "maxPercent": 100,
+      "durability": 0.82,
+      "stability": 0.85
+    }
+  ]
+}

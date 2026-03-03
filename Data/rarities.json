@@ -1,0 +1,38 @@
+[
+  {
+    "step": 1,
+    "name": "Common",
+    "threshold": 0,
+    "tier": 1
+  },
+  {
+    "step": 2,
+    "name": "Uncommon",
+    "threshold": 0.70,
+    "tier": 2
+  },
+  {
+    "step": 3,
+    "name": "Rare",
+    "threshold": 0.80,
+    "tier": 3
+  },
+  {
+    "step": 4,
+    "name": "Epic",
+    "threshold": 0.86,
+    "tier": 4
+  },
+  {
+    "step": 5,
+    "name": "Legendary",
+    "threshold": 0.92,
+    "tier": 5
+  },
+  {
+    "step": 6,
+    "name": "Mythic",
+    "threshold": 0.97,
+    "tier": 6
+  }
+]

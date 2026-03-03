@@ -1,0 +1,4 @@
+{
+  "description": "Multiplier per smith level: 1.0 + (level * bonusPerLevel)",
+  "bonusPerLevel": 0.01
+}

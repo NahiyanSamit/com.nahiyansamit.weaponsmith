@@ -1,0 +1,36 @@
+{
+  "description": "Sharpening edge precision penalties. Final quality check affecting cutting performance.",
+  "parameter": "edgePrecision",
+  "thresholds": [
+    {
+      "minPrecision": 0.95,
+      "damage": 1.0,
+      "penetration": 1.0,
+      "critChance": 1.0
+    },
+    {
+      "minPrecision": 0.85,
+      "damage": 0.99,
+      "penetration": 0.98,
+      "critChance": 0.99
+    },
+    {
+      "minPrecision": 0.70,
+      "damage": 0.97,
+      "penetration": 0.96,
+      "critChance": 0.97
+    },
+    {
+      "minPrecision": 0.50,
+      "damage": 0.94,
+      "penetration": 0.92,
+      "critChance": 0.95
+    },
+    {
+      "minPrecision": 0.0,
+      "damage": 0.90,
+      "penetration": 0.88,
+      "critChance": 0.92
+    }
+  ]
+}

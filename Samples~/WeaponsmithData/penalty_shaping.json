@@ -1,0 +1,36 @@
+{
+  "description": "Shaping accuracy penalties. Primary skill-based step affecting weapon's core offensive stats.",
+  "parameter": "shapingAccuracy",
+  "thresholds": [
+    {
+      "minAccuracy": 0.95,
+      "damage": 1.0,
+      "penetration": 1.0,
+      "stagger": 1.0
+    },
+    {
+      "minAccuracy": 0.85,
+      "damage": 0.99,
+      "penetration": 0.99,
+      "stagger": 0.99
+    },
+    {
+      "minAccuracy": 0.70,
+      "damage": 0.96,
+      "penetration": 0.96,
+      "stagger": 0.96
+    },
+    {
+      "minAccuracy": 0.50,
+      "damage": 0.93,
+      "penetration": 0.93,
+      "stagger": 0.93
+    },
+    {
+      "minAccuracy": 0.0,
+      "damage": 0.89,
+      "penetration": 0.89,
+      "stagger": 0.89
+    }
+  ]
+}

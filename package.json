@@ -1,0 +1,28 @@
+{
+  "name": "com.nahiyansamit.weaponsmith",
+  "version": "1.0.0",
+  "displayName": "Weaponsmith Core",
+  "description": "A pure, data-driven weapon crafting library. All weapon data stored as ScriptableObjects for Unity, no JSON parsing required.",
+  "unity": "6000.1",
+  "dependencies": {},
+  "keywords": [
+    "weaponsmith",
+    "crafting",
+    "weapons",
+    "rpg",
+    "simulation",
+    "scriptableobject"
+  ],
+  "samples": [
+    {
+      "displayName": "Sample Data ScriptableObjects",
+      "description": "Pre-configured ScriptableObject data assets. Import these to see example weapon crafting data configured in Unity Inspector.",
+      "path": "Samples~/WeaponsmithData"
+    }
+  ],
+  "author": {
+    "name": "NahiyanSamit",
+    "email": "nahiyansamit@email.com",
+    "url": "https://github.com/NahiyanSamit/"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "description": "Treatment coverage penalties. Protection and preservation - affects durability.",
+  "parameter": "coverageQuality",
+  "thresholds": [
+    {
+      "minQuality": 0.95,
+      "durability": 1.0
+    },
+    {
+      "minQuality": 0.85,
+      "durability": 0.99
+    },
+    {
+      "minQuality": 0.70,
+      "durability": 0.96
+    },
+    {
+      "minQuality": 0.50,
+      "durability": 0.93
+    },
+    {
+      "minQuality": 0.0,
+      "durability": 0.89
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "description": "Reinforcing penalties. Stat buffs and structural upgrades.",
+  "parameter": "structuralIntegrity",
+  "thresholds": [
+    {
+      "minIntegrity": 0.95,
+      "durability": 1.0,
+      "stability": 1.0,
+      "blockPower": 1.0
+    },
+    {
+      "minIntegrity": 0.85,
+      "durability": 0.99,
+      "stability": 0.99,
+      "blockPower": 0.99
+    },
+    {
+      "minIntegrity": 0.70,
+      "durability": 0.96,
+      "stability": 0.96,
+      "blockPower": 0.97
+    },
+    {
+      "minIntegrity": 0.50,
+      "durability": 0.93,
+      "stability": 0.93,
+      "blockPower": 0.95
+    },
+    {
+      "minIntegrity": 0.0,
+      "durability": 0.89,
+      "stability": 0.89,
+      "blockPower": 0.92
+    }
+  ]
+}

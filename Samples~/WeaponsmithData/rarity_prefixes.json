@@ -1,0 +1,11 @@
+{
+  "description": "Multiple name prefixes for each rarity tier. System randomly selects one.",
+  "prefixes": {
+    "Common": ["", "Simple", "Basic", "Standard", "Common"],
+    "Uncommon": ["Quality", "Refined", "Improved", "Enhanced", "Solid"],
+    "Rare": ["Superior", "Fine", "Exceptional", "Distinguished", "Noble"],
+    "Epic": ["Masterwork", "Exquisite", "Magnificent", "Grand", "Heroic"],
+    "Legendary": ["Legendary", "Mythical", "Fabled", "Renowned", "Immortal"],
+    "Mythic": ["Transcendent", "Godforged", "Celestial", "Eternal", "Divine"]
+  }
+}

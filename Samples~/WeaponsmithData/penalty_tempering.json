@@ -1,0 +1,31 @@
+{
+  "description": "Tempering control penalties. Balances the quench - affects structural integrity.",
+  "parameter": "tempControl",
+  "thresholds": [
+    {
+      "minControl": 0.95,
+      "durability": 1.0,
+      "stability": 1.0
+    },
+    {
+      "minControl": 0.85,
+      "durability": 0.99,
+      "stability": 0.99
+    },
+    {
+      "minControl": 0.70,
+      "durability": 0.96,
+      "stability": 0.96
+    },
+    {
+      "minControl": 0.50,
+      "durability": 0.93,
+      "stability": 0.93
+    },
+    {
+      "minControl": 0.0,
+      "durability": 0.89,
+      "stability": 0.89
+    }
+  ]
+}

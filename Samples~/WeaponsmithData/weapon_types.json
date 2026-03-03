@@ -1,0 +1,57 @@
+{
+  "description": "Weapon categories determined by final stats",
+  "combatStyles": [
+    {
+      "id": "Heavy",
+      "minDamage": 30,
+      "maxDamage": null,
+      "minStaminaCost": 15,
+      "maxStaminaCost": null,
+      "minAttackSpeed": 1.8,
+      "maxAttackSpeed": null
+    },
+    {
+      "id": "Fast",
+      "minDamage": 0,
+      "maxDamage": 20,
+      "minStaminaCost": 0,
+      "maxStaminaCost": 15,
+      "minAttackSpeed": 0,
+      "maxAttackSpeed": 1.2
+    },
+    {
+      "id": "Balanced",
+      "minDamage": 20,
+      "maxDamage": 30,
+      "minStaminaCost": 10,
+      "maxStaminaCost": 20,
+      "minAttackSpeed": 1.2,
+      "maxAttackSpeed": 1.8
+    }
+  ],
+  "specialTraits": [
+    {
+      "id": "Magical",
+      "minManaAffinity": 12
+    },
+    {
+      "id": "BrutalArmor",
+      "minPenetration": 20
+    }
+  ],
+  "alignments": [
+    {
+      "id": "Cursed",
+      "minDamageOrPenetration": 30,
+      "maxStability": 40
+    },
+    {
+      "id": "Blessed",
+      "minDamageOrPenetration": 50,
+      "minStability": 70
+    },
+    {
+      "id": "None"
+    }
+  ]
+}

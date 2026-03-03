@@ -1,0 +1,154 @@
+{
+  "additives": [
+    {
+      "id": "None",
+      "smithLevelRequired": 1,
+      "statModifiers": {},
+      "effects": []
+    },
+    {
+      "id": "ViperVenom",
+      "smithLevelRequired": 6,
+      "statModifiers": {
+        "damage": 1.15,
+        "penetration": 1.10,
+        "critChance": 1.20,
+        "stability": 0.95
+      },
+      "effects": [
+        {
+          "name": "Poison Coating",
+          "description": "Attacks inflict poison damage",
+          "value": 15,
+          "type": "Poison"
+        }
+      ]
+    },
+    {
+      "id": "DragonBlood",
+      "smithLevelRequired": 21,
+      "statModifiers": {
+        "damage": 1.25,
+        "penetration": 1.15,
+        "manaAffinity": 1.30,
+        "durability": 0.90
+      },
+      "effects": [
+        {
+          "name": "Dragon Fire",
+          "description": "Burns enemies with draconic flames",
+          "value": 25,
+          "type": "Fire"
+        }
+      ]
+    },
+    {
+      "id": "PhoenixAsh",
+      "smithLevelRequired": 26,
+      "statModifiers": {
+        "durability": 1.25,
+        "stability": 1.20,
+        "manaAffinity": 1.15
+      },
+      "effects": [
+        {
+          "name": "Regeneration",
+          "description": "Slowly repairs itself over time",
+          "value": 10,
+          "type": "Holy"
+        },
+        {
+          "name": "Holy Flames",
+          "description": "Divine fire against dark creatures",
+          "value": 20,
+          "type": "Holy"
+        }
+      ]
+    },
+    {
+      "id": "ArcaneDust",
+      "smithLevelRequired": 16,
+      "statModifiers": {
+        "manaAffinity": 1.40,
+        "damage": 0.95
+      },
+      "effects": [
+        {
+          "name": "Arcane Surge",
+          "description": "Amplifies magical effects",
+          "value": 20,
+          "type": "Magical"
+        }
+      ]
+    },
+    {
+      "id": "DiamondPowder",
+      "smithLevelRequired": 21,
+      "statModifiers": {
+        "durability": 1.30,
+        "penetration": 1.15,
+        "damage": 1.05
+      },
+      "effects": [
+        {
+          "name": "Armor Piercing",
+          "description": "Enhanced penetration through armor",
+          "value": 15,
+          "type": "Physical"
+        }
+      ]
+    },
+    {
+      "id": "MoonstoneFragment",
+      "smithLevelRequired": 16,
+      "statModifiers": {
+        "critChance": 1.35,
+        "critMultiplier": 1.20,
+        "manaAffinity": 1.15
+      },
+      "effects": [
+        {
+          "name": "Lunar Empowerment",
+          "description": "Enhanced power under moonlight",
+          "value": 20,
+          "type": "Magical"
+        }
+      ]
+    },
+    {
+      "id": "BasiliskVenom",
+      "smithLevelRequired": 16,
+      "statModifiers": {
+        "damage": 1.18,
+        "critChance": 1.25,
+        "durability": 0.93
+      },
+      "effects": [
+        {
+          "name": "Petrifying Strike",
+          "description": "Chance to petrify enemies",
+          "value": 10,
+          "type": "Poison"
+        }
+      ]
+    },
+    {
+      "id": "ElderBlood",
+      "smithLevelRequired": 36,
+      "statModifiers": {
+        "damage": 1.20,
+        "manaAffinity": 1.35,
+        "durability": 1.15,
+        "stability": 1.10
+      },
+      "effects": [
+        {
+          "name": "Ancient Power",
+          "description": "Imbued with primordial strength",
+          "value": 25,
+          "type": "Magical"
+        }
+      ]
+    }
+  ]
+}

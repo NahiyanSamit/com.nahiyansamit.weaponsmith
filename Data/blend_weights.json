@@ -1,0 +1,55 @@
+{
+  "description": "How functional vs control material stats are blended",
+  "default": { 
+    "functional": 0.7, 
+    "control": 0.3 
+  },
+  "damage": { 
+    "functional": 0.8, 
+    "control": 0.2 
+  },
+  "penetration": { 
+    "functional": 0.9, 
+    "control": 0.1 
+  },
+  "attackSpeed": { 
+    "functional": 0.4, 
+    "control": 0.6 
+  },
+  "staminaCost": { 
+    "functional": 0.45, 
+    "control": 0.55 
+  },
+  "reach": { 
+    "functional": 0.85, 
+    "control": 0.15 
+  },
+  "stagger": { 
+    "functional": 0.7, 
+    "control": 0.3 
+  },
+  "critChance": { 
+    "functional": 0.4, 
+    "control": 0.6 
+  },
+  "critMultiplier": { 
+    "functional": 0.75, 
+    "control": 0.25 
+  },
+  "durability": { 
+    "functional": 0.6, 
+    "control": 0.4 
+  },
+  "stability": { 
+    "functional": 0.5, 
+    "control": 0.5 
+  },
+  "blockPower": { 
+    "functional": 0.5, 
+    "control": 0.5 
+  },
+  "manaAffinity": { 
+    "functional": 0.65, 
+    "control": 0.35 
+  }
+}

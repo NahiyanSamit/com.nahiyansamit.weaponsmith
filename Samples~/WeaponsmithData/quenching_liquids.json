@@ -1,0 +1,106 @@
+{
+  "liquids": [
+    {
+      "id": "Water",
+      "smithLevelRequired": 1,
+      "compatibleCategories": ["Metal", "Stone", "Wood", "Bone", "Glass"],
+      "incompatibleCategories": [],
+      "statModifiers": {
+        "durability": 1.05,
+        "stability": 1.05
+      },
+      "incompatibleStatModifiers": {
+        "durability": 0.50,
+        "stability": 0.55
+      }
+    },
+    {
+      "id": "Oil",
+      "smithLevelRequired": 1,
+      "compatibleCategories": ["Metal", "Glass", "Bone"],
+      "incompatibleCategories": ["Stone"],
+      "statModifiers": {
+        "damage": 1.08,
+        "penetration": 1.05,
+        "durability": 1.02,
+        "stability": 0.97
+      },
+      "incompatibleStatModifiers": {
+        "damage": 0.6,
+        "penetration": 0.55,
+        "durability": 0.60,
+        "stability": 0.70
+      }
+    },
+    {
+      "id": "Brine",
+      "smithLevelRequired": 6,
+      "compatibleCategories": ["Metal"],
+      "incompatibleCategories": ["Wood", "Bone"],
+      "statModifiers": {
+        "damage": 1.03,
+        "durability": 1.08,
+        "stability": 1.10
+      },
+      "incompatibleStatModifiers": {
+        "damage": 0.60,
+        "durability": 0.50,
+        "stability": 0.65
+      }
+    },
+    {
+      "id": "Blood",
+      "smithLevelRequired": 11,
+      "compatibleCategories": ["Metal", "Bone", "Wood"],
+      "incompatibleCategories": ["Stone", "Glass"],
+      "statModifiers": {
+        "damage": 1.10,
+        "manaAffinity": 1.20,
+        "stability": 0.92
+      },
+      "incompatibleStatModifiers": {
+        "damage": 0.50,
+        "manaAffinity": 0.10,
+        "stability": 0.70
+      }
+    },
+    {
+      "id": "Mercury",
+      "smithLevelRequired": 21,
+      "compatibleCategories": ["Metal"],
+      "incompatibleCategories": ["Wood", "Bone", "Stone", "Glass"],
+      "statModifiers": {
+        "damage": 1.25,
+        "penetration": 1.20,
+        "attackSpeed": 1.10,
+        "durability": 0.75,
+        "stability": 0.70
+      },
+      "incompatibleStatModifiers": {
+        "damage": 0.50,
+        "penetration": 0.55,
+        "attackSpeed": 0.75,
+        "durability": 1.25,
+        "stability": 1.20
+      }
+    },
+    {
+      "id": "VoidWater",
+      "smithLevelRequired": 26,
+      "compatibleCategories": ["Metal", "Glass", "Bone"],
+      "incompatibleCategories": ["Wood"],
+      "statModifiers": {
+        "damage": 1.20,
+        "penetration": 1.15,
+        "manaAffinity": 1.25,
+        "stability": 0.80
+      },
+      "incompatibleStatModifiers": {
+        "damage": 0.60,
+        "penetration": 0.55,
+        "manaAffinity": 0.10,
+        "stability": 0.65
+      }
+    }
+  ]
+}
